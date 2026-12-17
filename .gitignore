@@ -1,0 +1,4 @@
+datasets/
+notebooks/catboost_info/
+notebooks/output.csv
+.ipynb_checkpoints/
